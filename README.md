@@ -94,25 +94,3 @@ src/
     ├── BookCard.jsx/.module.css     # Individual book card
     └── BookModal.jsx/.module.css    # Add/Edit modal with validation
 ```
-
-## 📦 Deployment
-
-### Vercel (Recommended)
-```bash
-npm install -g vercel
-vercel --prod
-```
-
-### Netlify
-```bash
-npm run build
-# Drag the `dist/` folder to Netlify's dashboard, or:
-netlify deploy --prod --dir=dist
-```
-
-## 🔧 To Use Your Own MockAPI
-
-1. Go to [mockapi.io](https://mockapi.io) and create a free account
-2. Create a new project
-3. Add a resource called `books` with fields: `title`, `author`, `genre`, `year`, `description`
-4. Copy your endpoint URL and update `BASE_URL` in `src/api.js`
