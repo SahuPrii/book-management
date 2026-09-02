@@ -73,10 +73,6 @@ const BASE_URL = 'https://6840eb8d1f1e5336a4603c4c.mockapi.io/api/v1';
   "description": "An epic saga set on a desert planet."
 }
 ```
-
-### Offline Mode
-If the API is unavailable, the app automatically falls back to `localStorage` with seed data — all CRUD operations continue to work locally.
-
 ## 📁 Project Structure
 
 ```
